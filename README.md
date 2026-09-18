@@ -4,7 +4,7 @@
 
 New York · [LinkedIn](https://www.linkedin.com/in/chas-huggins/)
 
-I'm a hands-on engineering generalist who takes complex problems from requirements to production. I work across frontend, backend, data, and platform, connecting product needs with system design and the code that makes it work.
+I'm a hands-on technical lead and engineering generalist who leads cross-team initiatives from technical discovery and architecture through implementation, release, and production operations. I work across frontend, backend, data, and platform, helping teams make sound technical decisions and build maintainable software.
 
 At Capital Technology Group, I lead special projects and Core Services engineering. My work spans application modernization, identity and data architecture, cross-team delivery, and production operations. Earlier roles include backend and React Native mobile architecture at Scrimmage and Python research and data pipelines at Vacheron Capital.
 
