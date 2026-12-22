@@ -1,37 +1,25 @@
 # Chas Huggins
 
-**Technical Lead, Special Projects & Core Services · Software Architect**
+**Technical Lead, Special Projects & Core Services** · New York · [Portfolio](https://www.chashuggins.io/) · [LinkedIn](https://www.linkedin.com/in/chas-huggins/)
 
-New York · [LinkedIn](https://www.linkedin.com/in/chas-huggins/)
+I set technical direction for a 15-engineer Core Services team at Capital Technology Group. I build distributed systems with Java, Spring Boot, Kafka and PostgreSQL on AWS.
 
-I'm a hands-on technical lead and engineering generalist who leads cross-team initiatives from technical discovery and architecture through implementation, release, and production operations. I work across frontend, backend, data, and platform, helping teams make sound technical decisions and build maintainable software.
+## ButDidIt?
 
-At Capital Technology Group, I lead special projects and Core Services engineering. My work spans application modernization, identity and data architecture, cross-team delivery, and production operations. Earlier roles include backend and React Native mobile architecture at Scrimmage and Python research and data pipelines at Vacheron Capital.
+Two Git searches each checked 20,000 paths. Both reported zero matches. **Would you sign off on both?**
 
-## How I work
+[![ButDidIt? Evidence or vibes? Take the 10-case challenge and decide which AI agent claims the tool records support.](https://hugginsc10.github.io/ButDidIt/social.png)](https://hugginsc10.github.io/ButDidIt/#challenge)
 
-- **Own the full lifecycle.** Requirements, architecture, implementation, testing, security, release, and operations: full DevSecOps ownership.
-- **Work across the system.** Build user-facing features, services, data flows, and the infrastructure that supports them.
-- **Turn ambiguity into delivery.** Define boundaries, make tradeoffs explicit, build critical components, and help teams carry the work through.
-- **Develop people and shared practices.** Mentor engineers, review designs and code, and turn lessons from production into repeatable delivery patterns.
+I built an open-source Python toolkit to check two claims against tool records — “I found nothing” and “I wrote it exactly once.” In the browser, you decide which claims to approve. A separate offline suite gives you 24 scripted cases to test your own approval logic.
 
-## Selected work
+**[Try the 10-case challenge](https://hugginsc10.github.io/ButDidIt/#challenge)** · [Explore the code and tests](https://github.com/hugginsc10/ButDidIt)
 
-### [PackMeasure 3D](https://github.com/hugginsc10/PackMeasure)
+## Backend and platform work
 
-A native iOS project that uses LiDAR to estimate item dimensions, maintain a local inventory, and calculate packing and vehicle-space estimates. I own the product design, application architecture, geometry processing, testing, and delivery.
+- **[Faster user search](https://www.chashuggins.io/#user-search)** — I rewrote Kafka message processing and fixed an N+1 query in user search. On the MFA endpoint, p99 latency fell from roughly 5 seconds to 120 ms.
+- **[Moving to Kubernetes in stages](https://www.chashuggins.io/#migration)** — I launched an ECS-to-EKS migration program covering roughly 70–80 services across 13 products. I built deployment templates and wrote a guide so teams could decide when to switch traffic or roll back.
 
-**Swift · SwiftUI · ARKit · LiDAR · Geometry processing**
+## Other projects
 
-**Status: open-source alpha.** Real-device measurement accuracy is still being refined. See the repository for current capabilities, setup instructions, and validation limits.
-
-## Technical range
-
-| Area | Technologies |
-| --- | --- |
-| Frontend & mobile | TypeScript, React, React Native, Swift, SwiftUI |
-| Backend & integration | Java, Spring Boot, Python, Flask, REST APIs |
-| Data & distributed systems | SQL, PostgreSQL, Redis, Kafka |
-| Cloud, security & delivery | AWS, Kubernetes, Terraform, Docker, CI/CD, OAuth 2.0, OIDC |
-
-[Connect on LinkedIn](https://www.linkedin.com/in/chas-huggins/)
+- **[Olympus](https://www.chashuggins.io/#olympus)** — My self-hosted workspace builds on the open-source Hermes agent core. I integrated Hindsight for shared memory and use a separate ledger to track who owns a task and what actually happened.
+- **[PackMeasure 3D](https://github.com/hugginsc10/PackMeasure)** — My SwiftUI app uses iPhone LiDAR to estimate how much space boxes and furniture will take up. It’s an open-source alpha in TestFlight. I’m still testing measurement accuracy and fit on real devices.
